@@ -186,3 +186,15 @@ C:\Dev\Repos\MTGDeckBuilder\MTGDeckBuilder\obj\Debug\net10.0\ref\MTGDeckBuilder.
 C:\DEV\Repos\MTGDeckBuilder\MTGDeckBuilder\obj\Debug\net10.0\MTGDeckBuilder.sourcelink.json
 C:\DEV\Repos\MTGDeckBuilder\MTGDeckBuilder\obj\Debug\net10.0\compressed\sy76453xdk-{0}-mfc4nfodhx-mfc4nfodhx.gz
 C:\DEV\Repos\MTGDeckBuilder\MTGDeckBuilder\obj\Debug\net10.0\compressed\mt29ckpa5g-{0}-f8s3jipsnf-f8s3jipsnf.gz
+C:\DEV\Repos\MTGDeckBuilder\MTGDeckBuilder\bin\Debug\net10.0\MTGDeckBuilder.runtimeconfig.dev.json
+C:\DEV\Repos\MTGDeckBuilder\MTGDeckBuilder\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\DEV\Repos\MTGDeckBuilder\MTGDeckBuilder\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\DEV\Repos\MTGDeckBuilder\MTGDeckBuilder\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\DEV\Repos\MTGDeckBuilder\MTGDeckBuilder\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\DEV\Repos\MTGDeckBuilder\MTGDeckBuilder\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\DEV\Repos\MTGDeckBuilder\MTGDeckBuilder\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+C:\DEV\Repos\MTGDeckBuilder\MTGDeckBuilder\obj\Debug\net10.0\scopedcss\scopedcss.cache
+C:\DEV\Repos\MTGDeckBuilder\MTGDeckBuilder\obj\Debug\net10.0\compressed\wx1q63ul1k-{0}-tchfgznwy8-tchfgznwy8.gz
+C:\DEV\Repos\MTGDeckBuilder\MTGDeckBuilder\obj\Debug\net10.0\compressed\2uaknys9wr-{0}-t0cabq97md-t0cabq97md.gz
+C:\DEV\Repos\MTGDeckBuilder\MTGDeckBuilder\obj\Debug\net10.0\compressed\cbzsgogxx9-{0}-v1vy2to33n-v1vy2to33n.gz
+C:\DEV\Repos\MTGDeckBuilder\MTGDeckBuilder\obj\Debug\net10.0\compressed\fgjzns5851-{0}-ysew0n4kjn-ysew0n4kjn.gz
